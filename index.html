@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>My Learning | KodAkademi</title>
+</head>
+<body>
+    <header>
+        <div class="headerContainer">
+            <div class="logo">
+                <a href="#">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    KodAkademi
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">My Courses</a>
+                    </li>
+                    <li>
+                        <a href="#" class="active">My Learning</a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            My Profile
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <i class="fa-solid fa-gear"></i>
+                                    Settings
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fa-solid fa-award"></i>
+                                    My Certificates
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fa-solid fa-right-from-bracket"></i>
+                                    Log Out
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <div style="clear: both;"></div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <hgroup>
+                <h2>My Learning</h2>
+                <p>Welcome back Ayşe, pick up where you left off </p>
+            </hgroup>
+            <div class="content">
+                <section>
+                    <h3>Courses in Progress</h3>
+                    <article>
+                        <figure>
+                            <img src="img/html-css.svg" alt="HTML5 and CSS3 Course">
+                            <figcaption>
+                                <i class="fa-solid fa-user"></i>
+                                Instructor: Mehmet Yılmaz
+                            </figcaption>
+                        </figure>
+                        <div class="cardContent">
+                            <h4>Web Design with HTML5 and CSS3 from Scratch</h4>
+                            <meter min="0" max="100" value="65" high="80" low="30" optimum="100"></meter>
+                            <span>65% complete</span>
+                            <p>
+                                <i class="fa-regular fa-clock"></i>
+                                Last accessed: <time datetime="2026-12-05">December 5, 2026</time>
+                            </p>
+                            <a href="#" class="btn">
+                                Continue
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <article>
+                        <figure>
+                            <img src="img/javascript.svg" alt="Modern JavaScript Course">
+                            <figcaption>
+                                <i class="fa-solid fa-user"></i>
+                                Instructor: Zeynep Kaya
+                            </figcaption>
+                        </figure>
+                        <div class="cardContent">
+                            <h4>Modern JavaScript: From Basics to Advanced</h4>
+                            <meter min="0" max="100" value="20" high="80" low="30" optimum="100"></meter>
+                            <span>20% complete</span>
+                            <p>
+                                <i class="fa-regular fa-clock"></i>
+                                Last accessed: <time datetime="2026-11-28">November 28, 2026</time>
+                            </p>
+                            <a href="#" class="btn">
+                                Continue
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="completed">
+                        <figure>
+                            <img src="img/git.svg" alt="Git and GitHub Course">
+                            <figcaption>
+                                <i class="fa-solid fa-user"></i>
+                                Instructor: Can Demir
+                            </figcaption>
+                        </figure>
+                        <div class="cardContent">
+                            <h4>Version Control with Git and GitHub</h4>
+                            <meter min="0" max="100" value="100" high="80" low="30" optimum="100"></meter>
+                            <span>100% complete</span>
+                            <p>
+                                <i class="fa-regular fa-clock"></i>
+                                Completed: <time datetime="2026-10-14">October 14, 2026</time>
+                            </p>
+                            <a href="#" class="btn">
+                                View Certificate
+                                <i class="fa-solid fa-award"></i>
+                            </a>
+                        </div>
+                        <span class="badge">
+                            <i class="fa-solid fa-check"></i>
+                            Completed
+                        </span>
+                    </article>
+                </section>
+                <aside>
+                    <div class="box">
+                        <h3>
+                            <i class="fa-solid fa-list-check"></i>
+                            Upcoming Assignments
+                        </h3>
+                        <ul>
+                            <li class="overdue">
+                                Flexbox exercise
+                                <time datetime="2026-12-06">December 6</time>
+                            </li>
+                            <li>
+                                Personal blog page
+                                <time datetime="2026-12-10">December 10</time>
+                            </li>
+                            <li>
+                                JS: Array methods quiz
+                                <time datetime="2026-12-15">December 15</time>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="box">
+                        <h3>
+                            <i class="fa-solid fa-folder-open"></i>
+                            Lecture Notes
+                        </h3>
+                        <ul>
+                            <li>
+                                <a href="notes/week1-html-basics.pdf" target="_blank">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                    Week 1 - HTML Basics
+                                </a>
+                            </li>
+                            <li>
+                                <a href="notes/week2-css-selectors.pdf" target="_blank">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                    Week 2 - CSS Selectors
+                                </a>
+                            </li>
+                            <li>
+                                <a href="notes/project-files.zip" download>
+                                    <i class="fa-solid fa-file-zipper"></i>
+                                    Project Files
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+            <div class="form">
+                <h2>Ask the Instructor</h2>
+                <form action="#">
+                    <div>
+                        <label for="course">Course</label>
+                        <select id="course">
+                            <option value="0" selected disabled>-- Select a course --</option>
+                            <option value="1">Web Design with HTML5 and CSS3 from Scratch</option>
+                            <option value="2">Modern JavaScript</option>
+                            <option value="3">Version Control with Git and GitHub</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="answer">Your Question</label>
+                        <textarea id="answer" placeholder="Describe where you got stuck in detail..." rows="6"></textarea>
+                    </div>
+                    <div class="buttons">
+                        <button type="submit" class="btn">
+                            Send
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <button type="submit" class="btn" disabled>Save Draft</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 KodAkademi. All rights reserved.</p>
+    </footer>
+</body>
+</html>

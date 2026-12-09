@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e44d26"/>
+      <stop offset="1" stop-color="#264de4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+
+  <!-- Code editor window -->
+  <rect x="60" y="50" width="330" height="230" rx="14" fill="#1e1e2e"/>
+  <rect x="60" y="50" width="330" height="36" rx="14" fill="#2a2a3c"/>
+  <rect x="60" y="72" width="330" height="14" fill="#2a2a3c"/>
+  <circle cx="84" cy="68" r="6" fill="#ff5f57"/>
+  <circle cx="104" cy="68" r="6" fill="#febc2e"/>
+  <circle cx="124" cy="68" r="6" fill="#28c840"/>
+  <text x="200" y="73" font-family="Consolas, monospace" font-size="13" fill="#8b8fa8">index.html</text>
+
+  <g font-family="Consolas, monospace" font-size="17">
+    <text x="82" y="122"><tspan fill="#89b4fa">&lt;header&gt;</tspan></text>
+    <text x="106" y="150"><tspan fill="#89b4fa">&lt;h1&gt;</tspan><tspan fill="#cdd6f4">Hello</tspan><tspan fill="#89b4fa">&lt;/h1&gt;</tspan></text>
+    <text x="82" y="178"><tspan fill="#89b4fa">&lt;/header&gt;</tspan></text>
+    <text x="82" y="218"><tspan fill="#f9e2af">.kart</tspan><tspan fill="#cdd6f4"> {</tspan></text>
+    <text x="106" y="244"><tspan fill="#94e2d5">color</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#fab387">#264de4</tspan><tspan fill="#cdd6f4">;</tspan></text>
+    <text x="82" y="270"><tspan fill="#cdd6f4">}</tspan></text>
+  </g>
+
+  <!-- Big label -->
+  <text x="420" y="150" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">&lt;/&gt;</text>
+  <text x="420" y="205" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">HTML5</text>
+  <text x="420" y="242" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">&amp; CSS3</text>
+
+  <text x="60" y="325" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" opacity="0.85">Web Design from Scratch</text>
+</svg>
